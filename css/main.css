@@ -1,0 +1,13 @@
+* { 
+    background: lightblue;
+}
+.list {
+    color: darkmagenta;
+    font-weight: 400;
+    font-size: 20px;    
+}
+ @media screen and (max-width: 480px) {
+  body {
+    background: lightgreen;
+  }
+}
